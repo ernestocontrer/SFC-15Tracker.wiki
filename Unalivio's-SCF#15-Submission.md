@@ -17,7 +17,7 @@ Result: Competed 👍. We built backend and frontend system, log in, order creat
 Description: Operational Minimum Viable Product integrated with the Payment gateway for  Cash-in system.  
 
 ### Stellar Anchor Cash-in
-Reviewer Instructions: Reviewer logs into [[https://](https://unalivio.com](https://unalivio.com/) creates an order and pays it with a bank transfer Deposit from a Chilean Bank. Unalivio is integrated into PMI international. Unalivio is also integrated to accept USDC on stellar, so the payment can be done as well using USDC on stellar from a wallet such as Lobster.
+Reviewer Instructions: Reviewer logs into [[https://](https://unalivio.com](https://unalivio.com/) creates an order and pays it with a bank transfer Deposit from a Chilean Bank. Unalivio is integrated with Stellar Anchor PMI international Chile. Unalivio is also integrated to accept USDC on stellar, so the payment can be done as well using USDC on stellar from a wallet such as Lobster.
 
 Result: Competed 👍. We have integrated PMI, USDC and other cash-ins. 
 
