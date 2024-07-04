@@ -36,7 +36,7 @@ Reviewer Instructions: Reviewer logs into [www.unalivio.com](http://www.unalivio
 Result: Competed 👍 Backend completed and frontend system operational for merchants, including log in, order review, transaction details and withdrawals via USDC and others
 
 ## **Deliverable 4**
-Initial network of merchants of at least 10 brands.
+Initial network of merchants of at least 10 brand allies.
 
 ### List of 12 Merchants for MVP 
 Reviewer Instructions: Reviewer logs into [[www.unalivio.com](http://www.unalivio.com/)/service](https://services.unalivio.com/create-order) and selects any of the 12 live merchant affiliated currently. They are all in Caracas, and there are links to addresses to confirm them. 
