@@ -1,5 +1,5 @@
 Please see a demo video of how the full system works on:
-https://youtu.be/nt0hoyLlf8I
+https://youtu.be/Z4aFD09G2do
 
 # **Deliverables List**
 Our initial deliverable consists of a fully functional Minimum Viable Product (MVP) integrated with the preliminary Payment gateway serving as a Cash-in system. 
